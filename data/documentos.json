@@ -176,9 +176,9 @@
   {
     "project": "qd",
     "title": "Cartel oficial",
-    "description": "JPG · cartel de estreno · 30 de octubre de 2026",
-    "file": "assets/uploads/images/que-diablos/cartel-que-diablos.jpg",
-    "preview": "assets/uploads/images/que-diablos/cartel-que-diablos.jpg",
+    "description": "JPG · cartel de estreno · 3 de enero de 2027",
+    "file": "assets/uploads/images/que-diablos/cartel-estreno-20270103.jpg",
+    "preview": "assets/uploads/images/que-diablos/cartel-estreno-20270103.jpg",
     "kind": "Cartel",
     "status": "available",
     "order": 4,
@@ -187,9 +187,9 @@
     "title_fr": "Affiche officielle",
     "title_de": "Offizielles Plakat",
     "title_it": "Locandina ufficiale",
-    "description_en": "JPG · premiere poster · 30 October 2026",
-    "description_fr": "JPG · affiche de création · 30 octobre 2026",
-    "description_de": "JPG · Premierenplakat · 30. Oktober 2026",
-    "description_it": "JPG · locandina del debutto · 30 ottobre 2026"
+    "description_en": "JPG · premiere poster · 3 January 2027",
+    "description_fr": "JPG · affiche de création · 3 janvier 2027",
+    "description_de": "JPG · Premierenplakat · 3. Januar 2027",
+    "description_it": "JPG · locandina del debutto · 3 gennaio 2027"
   }
 ]

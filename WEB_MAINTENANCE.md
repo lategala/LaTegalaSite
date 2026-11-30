@@ -68,8 +68,8 @@ URL pública: https://lategala.github.io/LaTegalaSite/
 - Trayectoria incluye Entremeses de Cervantes, La Principita, Finaos, Ligazón, Caleidoscopio, Valle-Inclán, Karl Valentin Bar, A solas con la verdad, El Sueño de una Noche de Verano y De IMPROviso.
 
 ## ¡Qué Diablos!
-- Estreno previsto: 30 octubre 2026, 18:00, Teatro Hermanas Manuela y Esperanza Espínola, Teguise.
-- Cartel oficial publicado: `assets/uploads/images/que-diablos/cartel-que-diablos.jpg`.
+- Estreno previsto: 3 de enero de 2027, 18:00, Teatro Hermanas Manuela y Esperanza Espínola, Teguise.
+- Cartel oficial publicado: `assets/uploads/images/que-diablos/cartel-estreno-20270103.jpg`.
 - Fotografías oficiales publicadas: `foto-01.jpg` a `foto-05.jpg`, en `assets/uploads/images/que-diablos/`, con ampliación y descarga individual desde la galería.
 - Dossier completo para web publicado: `downloads/uploads/dossier-que-diablos.pdf` (sustituido por el dosier adjunto el 8/10/2026).
 - El cartel aparece en portada como fondo del bloque «Próximo estreno» con aproximadamente 60 % de opacidad, en el catálogo y en la ficha del espectáculo.
